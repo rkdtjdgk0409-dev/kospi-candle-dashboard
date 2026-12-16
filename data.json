@@ -1,23 +1,15 @@
 {
-  "updatedAt": "2026-12-15 11:57:13 KST",
+  "updatedAt": "2026-12-16 11:41:56 KST",
   "source": "Yahoo Finance 지연 시세",
   "market": {
     "ticker": "^KS11",
     "name": "코스피",
     "unit": "KOSPI",
-    "latest": 4978.8398,
-    "change": -152.4,
-    "changePct": -2.97,
-    "marketDate": "2026-12-15",
+    "latest": 4990.6499,
+    "change": -140.59,
+    "changePct": -2.74,
+    "marketDate": "2026-12-16",
     "candles": [
-      {
-        "time": "2025-12-15",
-        "open": 4053.74,
-        "high": 4123.1899,
-        "low": 4052.6499,
-        "close": 4090.5901,
-        "volume": 346800
-      },
       {
         "time": "2025-12-16",
         "open": 4093.3201,
@@ -1963,12 +1955,12 @@
         "volume": 185600
       },
       {
-        "time": "2026-12-15",
-        "open": 5105.1201,
-        "high": 5105.3999,
-        "low": 4947.4902,
-        "close": 4978.8398,
-        "volume": 100672
+        "time": "2026-12-16",
+        "open": 4883.3101,
+        "high": 4998.5801,
+        "low": 4862.1201,
+        "close": 4990.6499,
+        "volume": 106155
       }
     ]
   }
